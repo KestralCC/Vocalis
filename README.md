@@ -59,4 +59,5 @@ Vocalis is released under the MIT license (see `LICENSE`). It relies on software
 
 ## Support the project
 
-Vocalis is and will stay free. If you find it useful, you can leave an optional donation (link coming soon).
+Vocalis is and will stay free. If you find it useful, you can leave an optional donation 
+https://ko-fi.com/kestralcc
