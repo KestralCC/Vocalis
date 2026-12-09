@@ -6,3 +6,5 @@ argostranslate
 # openai-whisper
 # whisperx
 # demucs
+
+# Also requires FFmpeg, installed separately (see README)
