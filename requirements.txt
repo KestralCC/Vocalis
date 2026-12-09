@@ -1,0 +1,8 @@
+PySide6
+faster-whisper
+numpy
+argostranslate
+# Opzionali (downloadable from the app):
+# openai-whisper
+# whisperx
+# demucs
