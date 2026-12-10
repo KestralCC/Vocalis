@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="256" height="256" alt="logo" src="https://github.com/user-attachments/assets/aa1ddddc-6c1b-4eca-b2db-4a00c91c3871" />
+    <img width="256" height="256" alt="logo" src="https://github.com/user-attachments/assets/6d45754b-33d6-49d8-88a3-a454dff9a13e" />
 </p>
 
 <h1 align="center">Vocalis</h1>
