@@ -16,9 +16,34 @@ Free desktop app that turns your videos into **subtitles**, built for Shorts, Re
 - Editor with timeline, live preview, and find & replace
 - Subtitles split by sentence, by words, or by number of characters
 - Styles with fonts, outline, shadow, glow and animations (including **Wavy**)
+- **Custom style editor** with keyframes, shapes and karaoke highlighting
 - Export to **SRT**, **ASS**, or video with burned-in subtitles (CPU or NVIDIA GPU)
 - Subtitle translation (Argos Translate) and voice isolation (Demucs)
-- Italian and English interface, light and dark theme
+- Guided setup on first launch
+- Interface in 9 languages, light and dark theme
+
+## Custom styles
+
+Open the **Custom** tab and press **+** to build your own style, with a live preview on a sample text:
+
+- Font, size, colors, outline and shadow
+- Glow, background and karaoke
+- Shapes behind the text (highlighter, underline, box, side bar), which can follow the spoken word
+- Premiere Pro-style keyframes for scale, opacity and rotation, plus a starting position for the entrance
+
+| Shortcut | Action |
+|---|---|
+| Space | Play / pause |
+| ← → (with Shift) | Move by 1% (5%) |
+| Home / End | Go to start / end |
+| Delete | Delete the keyframe |
+| Ctrl+C / Ctrl+V | Copy / paste the value |
+| Ctrl+Z / Ctrl+Shift+Z | Undo / redo |
+| Ctrl+wheel, + / - | Zoom the keyframe timeline |
+
+## Interface languages
+
+Italiano, English, Español, Français, Deutsch, Português, Русский, 中文, 日本語
 
 ## Installation
 
@@ -39,7 +64,7 @@ Installing FFmpeg:
 | macOS | `brew install ffmpeg` |
 | Linux (Debian/Ubuntu) | `sudo apt install ffmpeg` |
 
-Transcription models and optional components (WhisperX, Demucs, Argos) can be installed from inside the app, under **Settings → Components and models**.
+Transcription models and optional components (WhisperX, Demucs, Argos) can be installed during the first-launch setup or later from **Settings → Components and models**.
 
 ## Status
 
@@ -59,5 +84,5 @@ Vocalis is released under the MIT license (see `LICENSE`). It relies on software
 
 ## Support the project
 
-Vocalis is and will stay free. If you find it useful, you can leave an optional donation 
+Vocalis is and will stay free. If you find it useful, you can leave an optional donation:
 https://ko-fi.com/kestralcc
