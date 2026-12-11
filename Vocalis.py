@@ -120,6 +120,7 @@ if MULTIMEDIA :
 LINGUA_UI ="it"
 _traduttore_qt =None
 _EN ={
+"Colora la parola":"Color the word",
 "+ Evidenziatore":"+ Highlighter","+ Sottolineatura":"+ Underline","+ Riquadro":"+ Box","+ Barra":"+ Bar",
 "Altro":"More","Forme":"Shapes","Bagliore":"Glow",
 'Configurazione iniziale':'Initial setup',
@@ -1907,7 +1908,13 @@ def disegno_ass (forma ):
         comando ={"MoveToElement":"m","LineToElement":"l","CurveToElement":"b"}.get (tipo ,"")
         parti .append (f"{comando } {round (e .x )} {round (e .y )}".strip ())
     return " ".join (parti )
+def senza_colore_parola (stile ):
+    # karaoke solo con forme o riquadro: la parola attiva tiene il colore del testo
+    if stile .get ("colora_parola",True ):
+        return stile
+    return dict (stile ,evidenzia =stile .get ("colore","#FFFFFF"))
 def genera_ass (blocchi ,segmenti ,stile ):
+    stile =senza_colore_parola (stile )
     larghezza ,altezza =RISOLUZIONI [stile ["risoluzione"]]
     dimensione =max (8 ,round (altezza *stile ["dimensione"]/100 ))
     contorno =round (dimensione *stile ["spessore"]/100 )
@@ -3398,6 +3405,7 @@ class OverlaySottotitoli (QWidget ):
             self .raise_ ()
         self .update ()
     def imposta (self ,testo ,stile ,tempo =0.0 ,inizio_testo =0.0 ,tempi =None ):
+        stile =senza_colore_parola (stile )
         self .messaggio =""
         self .testo =testo or ""
         self .tempi =tempi
@@ -3844,6 +3852,7 @@ class SliderValore (QWidget ):
             self .etichetta .setText (f"{testo } {self ._suffisso }".strip ())
         self .valueChanged .emit (float (v ))
 ACCESSORI_SPENTI ["decorazioni"]=[]
+ACCESSORI_SPENTI ["colora_parola"]=True
 class SchedeForme (QWidget ):
     # forme con aggiunta rapida; i campi meno usati stanno sotto "Altro"
     PRONTE =(("+ Evidenziatore","arrotondato",15 ,True ),("+ Sottolineatura","sotto",0 ,True ),
@@ -4190,7 +4199,7 @@ class EditorStile (QDialog ):
         def campo (chiave ,tipo ):
             if tipo is bool :
                 w =_QCheckBox ()
-                w .setChecked (bool (self .base .get (chiave )))
+                w .setChecked (bool (self .base .get (chiave ,chiave =="colora_parola")))
             elif tipo is str :
                 w =PulsanteColore (self .base [chiave ])
             else :
@@ -4204,7 +4213,7 @@ class EditorStile (QDialog ):
         ("Bagliore","glow",(("Colore","col_glow",str ),("Intensita'","intensita_glow",100 ),("Opacita' %","opacita_glow",100 ),
         ("Bagliore del colore del testo","glow_come_testo",bool ))),
         ("Sfondo","sfondo",(("Colore","col_sfondo",str ),("Opacita' %","opacita_sfondo",100 ))),
-        ("Karaoke","karaoke",(("Colore evidenziato","evidenzia",str ),("Riquadro sulla parola","riquadro_parola",bool ),
+        ("Karaoke","karaoke",(("Colora la parola","colora_parola",bool ),("Colore evidenziato","evidenzia",str ),("Riquadro sulla parola","riquadro_parola",bool ),
         ("Colore del riquadro","col_riquadro_parola",str )))):
             gruppo =QGroupBox (T (titolo ))
             gruppo .setCheckable (True )
