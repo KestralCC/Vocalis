@@ -157,18 +157,18 @@ Vocalis is developed and tested on **Windows**. It is written in Python and Qt, 
 ## Interface look
 
 <p align="center">
-  <img src="docs/screenshots/main-window.png" width="32%" alt="Vocalis Editor">
-  <img src="docs/screenshots/styles-presets.png" width="32%" alt="Vocalis Styles">
-  <img src="docs/screenshots/custom-style-editor.png" width="32%" alt="Vocalis Custom Style Editor">
+  <img src="https://github.com/user-attachments/assets/85531f9d-eb61-42eb-a252-a521d24b5270" width="32%" alt="Vocalis Editor">
+  <img src="https://github.com/user-attachments/assets/1ae468b8-b45c-4b4d-935c-975a89596a48" width="32%" alt="Vocalis Styles">
+  <img src="https://github.com/user-attachments/assets/ff038ab7-4db0-4b2b-a0d3-223e93c19725" width="32%" alt="Vocalis Custom Style Editor">
 </p>
 <p align="center">
   <sub>Editor · Styles · Custom Style Editor</sub>
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/export.png" width="32%" alt="Vocalis Export">
-  <img src="docs/screenshots/first-launch-setup.png" width="32%" alt="Vocalis First Launch Setup">
-  <img src="docs/screenshots/settings-components.png" width="32%" alt="Vocalis Settings">
+  <img src="https://github.com/user-attachments/assets/e9e57e9b-4dfb-459f-90d6-fa39d3393c14" width="32%" alt="Vocalis Export">
+  <img src="https://github.com/user-attachments/assets/7787f1ea-c3b0-46c9-897d-a93a0f33d66b" width="32%" alt="Vocalis First Launch Setup">
+  <img src="https://github.com/user-attachments/assets/bbd55cd2-d772-4f92-baf4-e799a07ab9bb" width="32%" alt="Vocalis Settings">
 </p>
 <p align="center">
   <sub>Export · First Launch Setup · Components and Models</sub>
